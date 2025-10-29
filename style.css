@@ -1,0 +1,564 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+nav{
+    width: 100%;
+    height: 60px;
+    line-height: 70px;
+    padding: 0px 70px;
+    position: relative;
+    background-image: linear-gradient(#033747,#0127);
+    
+}
+
+h1{
+    color: #13addc;
+}
+
+nav .logo {
+    color: #7fbe13;
+    cursor: pointer;
+    font-family: roboto;
+}
+
+
+nav ul{
+    float: right;
+}
+
+nav .nav-bar {
+    margin-top: -67px;
+}
+
+nav li{
+    display: inline-block;
+    list-style: none;
+} 
+
+nav li a{
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 0px 20px;
+    color: rgb(9, 7, 7);
+    text-decoration: none;
+
+    
+}
+
+nav li a:hover{
+    color: #ef4496;
+    transition: all 0.4s ease 0s;
+    cursor: pointer;
+}
+
+nav .logo:hover{
+    color: #199cc4;
+    transition: all 0.4s ease 0s;
+    cursor: pointer;
+}
+
+.button1{
+    padding: 3px;
+    font-family: poppins;
+    text-transform: uppercase;
+    text-decoration: none;
+    margin-left: 60px;
+    border-radius: 40px;
+
+}
+
+.button1:hover{
+    background-color: #7d69ff;
+    cursor: pointer;
+}
+
+.button1:after{
+    background-color: #58c4e5;
+}
+
+button a{
+    text-decoration: none;
+    color: #4bc0e3;
+}
+/* 
+body{
+    background-color: #ebe8e8ea;
+} */
+
+.button2{
+    padding: 7px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-family: Roboto;
+}
+
+.button2:hover{
+    background-color: #033747;
+    color: #080504;
+    cursor: pointer;
+    font-family: Roboto;
+}
+
+.left-contaner{    
+  margin-top: 110px;
+  padding: 20px;
+    
+}
+
+.shoaib2{
+    margin-top: 10px;
+}
+
+.left-contaner p {
+    margin-top: 15px;
+    line-height: 30px;
+    font-family: Roboto;
+
+  
+}
+
+.img{
+    width: 350px;
+    height: 250px;
+    border-radius: 30px;
+    margin-left: 750px;
+    margin-top: -900px;    
+    cursor: pointer;
+}
+
+.button3{
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    font-family: Roboto;
+}
+
+.button3:hover{
+    background-color: #1e8aab;
+    cursor: pointer;
+    color: #672410;
+    
+}
+
+
+                         /* about css contaner  */
+
+
+
+.shoaib3{
+    margin-top: 40px;
+}
+
+.shoaib4{
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.left-contaner1 p{
+    margin-top: 40px;
+    padding: 30px;
+    line-height: 1.5;
+}
+
+.right-contaner1 p{
+     margin-left: 630px;
+    margin-top: -243px;  
+    line-height: 1.5;  
+
+}
+
+.left-contaner2{
+    margin-top: 150px;
+    margin-left: 75px;
+    border: 1px solid blue;
+    background-color: #b90e3c;
+    color: white;
+    border-radius: 30px;
+    width: 500px;
+    height: 650px;
+    line-height: 1.6;
+}
+
+.left-contaner2 p{
+    margin-top: 60px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+
+h5{
+    margin-top: 60px;
+    margin-left: 50px;
+    font-size: 2.5rem;
+    color: white;
+
+}
+
+.left-contaner3{
+    margin-top: -550px;
+    margin-left: 595px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 30px;
+    width: 280px;
+    height: 350px;
+    /* line-height: 1.6; */
+}
+
+.left-contaner3 h1{
+   margin-top: 160px;
+   margin-left: 25px;
+   line-height: 45px;
+}
+
+.left-contaner3 p{
+    margin-top: 15px;
+    margin-left: 25px;
+    line-height: 20px;
+}
+
+
+.left-contaner4{
+    background-image: url(image.png);
+    background-repeat: no-repeat;
+    margin-top: -350px;
+    margin-left: 900px;
+    border: 1px solid rgb(7, 7, 13);
+    border-radius: 30px;
+    width: 280px;
+    height: 185px;
+    
+}
+
+.left-contaner5{
+      background-color: #65230e;
+      height: 500px;
+      border-radius: 20px;
+      margin-top: 400px;
+}
+
+
+.left-contaner5 h1{
+    margin-left: -40px;
+    padding: 100px;
+    color: aliceblue;
+    font-size: 2.5rem ;
+}
+
+.left-contaner5 img{
+    width: 500px;
+    margin-left: 650px;
+    margin-top: -200px;
+}
+
+.left-contaner5 p{
+   margin-top: -250px;
+   margin-left: 60px;
+   line-height: 28px;
+   color: aliceblue;
+   font-weight: 300;
+   letter-spacing: 1px;
+
+}
+
+.left-contaner6{
+     margin-top: 200px;
+}
+
+.left-contaner6 h1{
+    font-size: 2.5rem ;
+    color: rgb(226, 217, 217);
+}
+
+.left-contaner6 .skp{
+    color: black;
+    margin-top: -60px;
+    margin-left: -100px;
+
+
+    
+}
+
+                           /* course CSS tag contaner  */
+
+
+
+.shoaib7{
+    margin-top: 20px;
+   margin-left: 20px;
+}
+
+.skp1{
+     margin-top: 20px;
+   margin-left: 40px;
+}
+
+.button4{
+    margin-top: 30px;
+    margin-left: 50px;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.button4:hover{
+    color: #ff8c69;
+    background-color: #033747;
+    cursor: pointer;
+}
+
+.shoaib8{
+    margin-top: 20px;
+    margin-left: 50px;
+}
+                                            /* card   */
+
+
+.progress-card{
+    background-color: beige;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-left: 70px;
+    border: 1px solid blueviolet;
+    width: 350px;
+    height: 130px;
+    
+}
+
+.progress-card h4{
+    color: black;
+    margin-top: 10px;
+    margin-left: 80px;
+}
+
+.progress-card p{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.progress-card .skp2{
+     margin-top: 20px;
+     margin-left: 30px;
+}
+
+.progress-card .skp2{
+     border: 1px solid #033747;
+     border-radius: 30px;
+     background-color: aqua;
+     width: 80px;
+     height: 25px;
+     padding: 4px;
+}
+
+
+                                                 /* card 1  */
+
+
+.progress-card1{
+    background-color:beige;
+    border-radius: 20px;
+    margin-top: -130px;
+    margin-left: 450px;
+    border: 1px solid blueviolet;
+    width: 350px;
+    height: 130px;
+    
+}
+
+.progress-card1 h4{
+    color: black;
+    margin-top: 10px;
+    margin-left: 80px;
+}
+
+.progress-card1 p{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.progress-card1 .skp3{
+     margin-top: 20px;
+     margin-left: 30px;
+}
+
+.progress-card1 .skp3{
+     border: 1px solid #033747;
+     border-radius: 30px;
+     background-color: aqua;
+     width: 80px;
+     height: 25px;
+     padding: 4px;
+}
+
+
+                                               /* card 2  */
+
+
+
+.progress-card2{
+    background-color:beige;
+    border-radius: 20px;
+    margin-top: -130px;
+    margin-left: 830px;
+    border: 1px solid blueviolet;
+    width: 350px;
+    height: 130px;
+    
+}
+
+.progress-card2 h4{
+    color: black;
+    margin-top: 10px;
+    margin-left: 80px;
+}
+
+.progress-card2 p{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.progress-card2 .skp4{
+     margin-top: 20px;
+     margin-left: 30px;
+}
+
+.progress-card2 .skp4{
+     border: 1px solid #033747;
+     border-radius: 30px;
+     background-color: bisque;
+     width: 80px;
+     height: 25px;
+     padding: 4px;
+}                                               
+
+
+
+
+                                              /* card 3  */
+
+
+
+
+.progress-card3{
+    background-color:beige;
+    border-radius: 20px;
+    margin-top: 40px;
+    margin-left: 70px;
+    border: 1px solid rgb(132, 129, 134);
+    width: 350px;
+    height: 130px;
+    
+}
+
+.progress-card3 h4{
+    color: black;
+    margin-top: 10px;
+    margin-left: 80px;
+}
+
+.progress-card3 p{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.progress-card3 .skp5{
+     margin-top: 20px;
+     margin-left: 30px;
+}
+
+.progress-card3 .skp5{
+     border: 1px solid #1299c3;
+     border-radius: 30px;
+     background-color: rgb(223, 172, 108);
+     width: 80px;
+     height: 25px;
+     padding: 4px;
+}                                  
+
+
+
+                                                /* card 4  */
+
+
+
+.progress-card4{
+    background-color:beige;
+    border-radius: 20px;
+    margin-top: -130px;
+    margin-left: 450px;
+    border: 1px solid blueviolet;
+    width: 350px;
+    height: 130px;
+    
+}
+
+.progress-card4 h4{
+    color: black;
+    margin-top: 10px;
+    margin-left: 80px;
+}
+
+.progress-card4 p{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.progress-card4 .skp6{
+     margin-top: 20px;
+     margin-left: 30px;
+}
+
+.progress-card4 .skp6{
+     border: 1px solid #033747;
+     border-radius: 30px;
+     background-color: bisque;
+     width: 80px;
+     height: 25px;
+     padding: 4px;
+}
+
+
+
+
+
+                                                /* card 5  */
+
+
+
+.progress-card5{
+    background-color:beige;
+    border-radius: 20px;
+    margin-top: -130px;
+    margin-left: 830px;
+    border: 1px solid blueviolet;
+    width: 350px;
+    height: 130px;
+    
+}
+
+.progress-card5 h4{
+    color: black;
+    margin-top: 10px;
+    margin-left: 80px;
+}
+
+.progress-card5 p{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.progress-card5 .skp7{
+     margin-top: 20px;
+     margin-left: 30px;
+}
+
+.progress-card5 .skp7{
+     border: 1px solid #033747;
+     border-radius: 30px;
+     background-color: bisque;
+     width: 80px;
+     height: 25px;
+     padding: 4px;
+}
